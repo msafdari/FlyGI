@@ -1,5 +1,71 @@
 # FlyGI durable worklog
 
+## November 22, 2026, 1:09 AM Pacific | Compass correction for the Kaggle thread: Kaggle's guidelines bar assistant-written posts, so the reply is the owner's to write; held emails 4 to 6 fixed
+
+The owner asked for the correction to go into Paper Track discussion 754287
+and whether the three held emails are ready. A read-only workflow
+(wggdn3x0y, three lanes: platform rules, the reply text and its link, the
+three emails) checked both before anything was posted or sent.
+
+**Kaggle's rules (READ first-hand, 2026-11-22).** The Kaggle Community
+Guidelines (kaggle.com/community-guidelines, "Updated March 4, 2026"; the
+same clause is in the 2025-02-24 version) allow generative AI in discussion
+posts and comments only to translate the author's own text or to check
+spelling and grammar, and ask that a post be "written and assembled by
+you". A checker subagent read this logged out; this session read the same
+clause again in the built-in browser. The Terms incorporate the
+Guidelines, and Paper Track rule 3.2.a binds entrants to the Terms. The
+competition rules say nothing about discussing or correcting a submission
+during judging, and a forum reply is not a Submission (rule 3.18.h).
+DECISION: the reply this session drafted was not posted and is not to be
+pasted. The owner writes the reply; this session can supply facts from
+docs/arenas/compass_correction_20261121.md and check spelling and grammar.
+
+**What the reply check found (reply lane).** Every number in the
+assistant's short version matched the run records, and the correction link
+opened logged out (HTTP 200; a made-up path on the same repo gave 404). But
+the short version dropped five things the correction document carries, so
+any shortening of it has to keep them: two results had been seen under the
+corrected map before the freeze (the bandedness and the fitted-compass
+outcome), so those two re-runs are confirmatory; the r_a agreement holds at
+the two settings with a valid fit and the third published value (0.391)
+still has none; the agreement is not independent evidence and is not a
+reproduction of the authors' realization (C3); the 25-of-200 reading is
+non-decisional; and the circuit figure's class-2 and class-3 statements are
+replaced. Thread state, logged out: 754287 is open for replies, has 2 votes
+and one comment, the owner's Nov 4 update, which still says "my fitted
+parameters differ from the published ones".
+
+**Emails 4 to 6 (email lane, then fixed here).** All five To: addresses
+were confirmed against the sources the drafts name, and every number
+matched the record. Fixed in the local, git-ignored drafts file
+(results/social/outreach_20261120/outreach_drafts.md; pre-edit copy kept in
+the session scratchpad, sha256 1b26cc72...): drafts 4 and 6 no longer say
+the fit returns the published realization (C3), and both now say the r_a
+agreement is not independent evidence; all three link the correction;
+draft 4 says the locked paper carries the withdrawn sentence and that the
+A_Delta = 4 figure (0.3909) comes from an unregistered diagnostic; draft 6
+gives the T4/T5 rewire figure as a mean over three splits, each with its
+own rewire. Checked here before editing: the 960-ordering family (AC-B1a),
+the October registration (partial freeze 2026-10-23), the three-split
+structure (t4t5_motion_arm.json, seeds 0 to 2, rewire seed 4242+seed), and
+that the paper never printed the old r_a values. The optional cc for Sandro
+Romani, romanis@janelia.hhmi.org, was read by the checker from page 1 of
+the bioRxiv version 2 PDF; not re-read here. Status: 5 and 6 ready, 4 ready
+once the owner replaces the placeholder line about themselves. Nothing was
+sent by this session.
+
+**Next steps, in order.**
+1. The owner writes and posts the correction reply in 754287: cite Biswas
+   et al. (bioRxiv 10.1101/2024.11.01.621596, v2), one link, no "check
+   out" or upvote wording, posted once (a second thread needs different
+   wording; Kaggle's duplicate filter rejected a near-copy on Nov 4).
+2. Then the owner sends emails 4 to 6, so the public record already
+   carries the correction when recipients follow the paper link.
+3. After the post: record its URL here, and change the correction
+   document's "It is a draft kept in the repository" sentence to say where
+   it was posted.
+
 ## November 21, 2026, 6:10 PM Pacific | Compass amended runs CLOSED: every outcome read by the pre-stated rules, no status word changed, the public claims corrected
 
 The eleven amended runs of the entry below are all first attempts, all
