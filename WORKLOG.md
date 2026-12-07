@@ -1,5 +1,122 @@
 # FlyGI durable worklog
 
+## December 6, 2026, 12:45 AM Pacific | Results day recorded: FlyGI did not place in the Paper Track; what December still asks for
+
+The December 4 checklist (inside the "November 21, 2026, 1:00 AM Pacific"
+entry) asked for the outcome to be recorded here. Everything below was
+checked on 2026-12-06 between about 00:05 and 00:45 Pacific, logged out:
+by this session (built-in browser, curl) and by a read-only workflow
+(wf_5bff8dfe-7e5: record, external-dates and public-state lanes, then a
+completeness critic that re-checked the claims that matter most). Nothing
+was posted, sent or signed in to.
+
+**The result (MEASURED 2026-12-06).** arcprize.org/competitions/2026 says
+ARC Prize 2026 has finished and lists the 2026 Paper Award winners: first
+Alexis Fox, second Mithil Vakde, third David Courtis, and eight honorable
+mentions. FlyGI is not among them. Kaggle's Paper Track Winners tab lists
+the same three prizes and says the competition has completed. So the
+winner clocks of AP-13 never started: the row is retired, and checklist
+item 5 ("if the paper placed") is moot. The Dec 4 results post does not
+mention FlyGI; it says ARC Prize returns in 2027 and aims to launch
+ARC-AGI-4 in Q1 2027 (external lane). No recorded prediction concerned
+placing, so the base rate kept in SYNTHESIS does not change (INFERRED
+from a grep of the tracked documents). ARC-AGI-3: the final private
+leaderboard is public, and the team is private rank 3154 (MEASURED by two
+agents from Kaggle's page API). The private score is not settled: one
+lane read 0.19 for submission 56650224 on the leaderboard, the submission
+notebook page shows 0.18 (V10), so neither is recorded as the result.
+
+**The December 4 reminder** (routine trig_01UbmVLLDq4SYpAPNrgLxexJ) fired
+at 2026-12-04 17:00:48 UTC and pushed the checklist to the owner's phone
+(run session cse_0186ZmY2MrCYR62wRpHkBm7Z).
+
+**Checklist items, one by one.**
+1. Results: above.
+2. Relaunch: not started; the owner decides. The platforms' written rules
+   (read logged out 2026-12-06 by the external lane) do not ban drafted
+   text but do restrict automation: LinkedIn's User Agreement asks members
+   to review and edit AI-generated content before sharing it and bars bots
+   or other unauthorized automated methods for creating or sharing posts;
+   X's developer guidelines say non-API browser automation results in
+   permanent suspension (X's Automation rules page returned 403 and was not
+   read). So the owner posts by hand, and the correction goes public first.
+3. and 4. Stand (open every link logged out; Hacker News is the owner's
+   alone).
+5. Moot.
+6. Loose ends: awesome-fly pull request 30 was merged by its maintainer on
+   2026-11-22 (MEASURED, GitHub API, merge commit 8bb170f). The reply to
+   Chan Kha Vu was posted 2026-11-21 (comment 3557746 in 754288). The
+   flyvis email and the note to the HN moderators were sent by the owner
+   (owner-reported on Nov 21); any answer from the moderators is not
+   known here. Emails 4 to 6 stay ready and, as far as this record shows,
+   unsent.
+7. This entry.
+
+**Public state (MEASURED 2026-12-06, logged out).** Discussions 754287
+and 754288 have no comment from anyone after 2026-11-22, and no outside
+comment awaits a reply. The compass correction has not been posted. The
+owner's Nov 4 comments in both threads (3550200 and 3550202) still say
+"my fitted parameters differ from the published ones". The LinkedIn post
+still says "My fitted numbers differ from the published ones" and that
+the recipe was "applied once"; X posts 7 and 8 carry the same statements
+according to docs/arenas/task1_arc_paper/x_post.md (X shows logged-out
+readers only post 1). The runtime dataset
+megusalexandrus/flygi-malecns-runtime returns 404 logged out, the same as
+a made-up dataset slug, and the public submission notebook lists its input
+as a private dataset: the automatic publication of AP-16 reached the
+linked notebook but not the dataset, so outsiders can read the notebook
+but not re-run it (INFERRED, assuming the notebook needs that input).
+
+**External dates (MEASURED 2026-12-06 from the organisers' own pages).**
+- IJCNN 2027 (Cape Town, June 14-18): regular papers due 2027-01-31, with
+  no time zone on ijcnn.org (the CMT site needs a login). Submissions
+  opened 2026-12-01; notification 2027-03-15; camera-ready and one full
+  author registration by 2027-04-12 AoE ($950 IEEE/INNS member, $1,100
+  non-member, early rate), and the author presents, in person or by
+  pre-recorded video. At most 6 pages including references, up to 4 more
+  at $100 each; double-blind (the repo URL names the owner); preprints
+  allowed; IEEE requires AI-generated content to be disclosed in the
+  acknowledgments. The record's 2027-01-15 date for workshop papers no
+  longer appears. The competition-proposal notification of 2026-12-15
+  concerns proposers only. Whether IEEE treats the DOI-registered Kaggle
+  writeup as prior publication is not checked; the program chairs can
+  answer it.
+- Telluride 2027 (official dates page): applications open 2027-02-01 and
+  are due 2027-03-10.
+- MLPerf Tiny: no next-round date is published; submitters must register
+  with the working group at least eight weeks before a deadline.
+
+**Disk (MEASURED).** /System/Volumes/Data is 98% full: 4.4 GiB free at
+00:40 Pacific, after dipping to about 120 MiB near 00:13 Pacific, when a
+shell refused to start with ENOSPC. Check free space before any run.
+
+**Next steps, in order (the owner's unless marked).**
+1. Write and post the compass correction in 754287 (unchanged since
+   Nov 22).
+2. Decide what to do about the live posts that still carry the withdrawn
+   sentence: the two Nov 4 Kaggle comments, the LinkedIn post (editable in
+   place) and X posts 7 and 8 (reply only).
+3. Send emails 4 to 6 after step 1.
+4. Decide this month whether to write the IJCNN 2027 paper (due
+   2027-01-31). The trivial alternative is not writing it.
+5. Optional: the relaunch, after steps 1 and 2; making the runtime dataset
+   public.
+6. Signed-in checks no logged-out reader could make: whether the writeup
+   became editable when the competition completed; the Rules tab, for any
+   clause binding entrants who did not place (no lane could fetch the
+   rules text); the Kaggle account email; the HN moderators' reply (a
+   revival of comment 50402381 would bring back the withdrawn sentence).
+
+**Commit note.** This entry and the status rows it changed (AP-13
+retired, AV-1 expired, HANDOFF Tasks 1 and 8, SYNTHESIS, the runbook's
+dates row) were committed and pushed with the owner's go on 2026-12-06,
+together with the unpushed 22b081a, on a tree with one known failing
+test: tests/test_league.py rejects the status "blocked", which the
+registry has used for H-T4T5-NATSTAT-DIRECTION since 2026-10-31
+(MEASURED today: 1 failed, 4 passed). The change is documentation only.
+Adding "blocked" to the test's legal statuses stays open for the
+owner's review (amendment section 14, item 10).
+
 ## November 22, 2026, 1:09 AM Pacific | Compass correction for the Kaggle thread: Kaggle's guidelines bar assistant-written posts, so the reply is the owner's to write; held emails 4 to 6 fixed
 
 The owner asked for the correction to go into Paper Track discussion 754287

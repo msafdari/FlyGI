@@ -128,4 +128,4 @@ GitHub repo.
 | 2026-10-26 | entry deadline — DONE (user joined the Paper Track 2026-10-02) |
 | 2026-11-02 | code-submission deadline (only relevant if AP-9's linking check fails) |
 | 2026-11-08 | papers due (verified, arcprize.org) |
-| 2026-12-04 | results announced; if placed: respond within 1 week, prize docs within 2 weeks (AP-13) |
+| 2026-12-04 | results announced; if placed: respond within 1 week, prize docs within 2 weeks (AP-13) — 2026-12-06: did not place (arcprize.org, Kaggle Winners tab); AP-13 retired |

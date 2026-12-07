@@ -187,7 +187,8 @@ membership required) and Task 8 (community venues: the IJCNN 2027
 competition proposal, due 2026-11-30, was analyzed NO-GO on
 2026-10-07 — task8_venues/ijcnn2027_go_no_go.md; the nearest live
 Task-8 vehicle is the IJCNN regular paper, due 2027-01-31, decidable
-after the 2026-12-04 ARC results; the user has not yet decided), plus
+now that the 2026-12-04 ARC results are in (FlyGI did not place); the
+user has not yet decided), plus
 the Task 1 release and submission dates (2026-11-01 / 2026-11-08).
 
 Measurements that would move this synthesis, in information order:
