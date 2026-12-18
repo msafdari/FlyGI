@@ -1,5 +1,95 @@
 # FlyGI durable worklog
 
+## December 17, 2026, 4:41 PM Pacific | Disk compaction: results JSON over 1 MB gzipped; four rebuildable items deleted on the owner's go
+
+The owner asked to free about 7 GB from the local repository. MEASURED: the
+whole checkout was 4.4 GB (data 2.2 GB, .venv 1.4 GB, results 563 MB,
+kaggle 92 MB, .git 58 MB, the separate fly-or-fake checkout 50 MB), with
+1.4 to 2.3 GiB free on the disk.
+
+- DONE (lossless, the 2026-09-28 rule widened from 10 MB to 1 MB): the 27
+  untracked, unpinned .json/.jsonl files over 1 MB under results/ were
+  gzipped, each verified by SHA-256 of the decompressed stream before the
+  original was removed. 237.7 MB became 21.3 MB; results/ went from
+  563 MB to 346 MB; free space went from 2.29 to 2.53 GiB. Original names,
+  sizes and hashes: results/COMPACTION_20261217.sha256 (local, ignored by
+  git). As before, a script that reads one of these files must gunzip it
+  first; the one script that names one (replay_click_coordinate_ab.py)
+  only writes it.
+- DELETED on the owner's go ("all"), about 3.2 GB, all rebuildable:
+  kaggle/dist/dataset (92 MB, staging for the Kaggle runtime dataset,
+  rebuilt by scripts/package_kaggle_dataset.py); the unpinned null and
+  reservoir graphs under data/processed/male-cns-v1.0/literal-rate-signed
+  (764 MB, rebuilt by `flygi graph nulls` / `flygi graph reservoirs` from
+  their seeds); .venv (1,424 MB; 54 installed packages are not in uv.lock,
+  so a full `uv pip freeze` must be saved first); the raw connectome
+  feather (1,003 MB, re-fetched by `flygi data fetch` from the URL and
+  SHA-256 in data/manifests; pinned by the compass wrapper). Measured
+  alternatives that do not pay: the null and reservoir .npz files are
+  already deflate-compressed (gzip saves nothing), and the raw feather
+  shrinks only 24 to 27% (gzip -1, zstd -10).
+- How each comes back, checked BEFORE deleting (MEASURED 2026-12-17):
+  the raw feather's URL still answers HTTP 200 with the recorded
+  1,051,241,946 bytes, last modified 2026-06-03, and Google's MD5 for it
+  equals the local file's MD5, so `flygi data fetch` will reproduce the
+  recorded SHA-256 (e35da783...). The full package list was saved to
+  configs/venv-freeze-20261217.txt (126 packages, project excluded, no
+  local paths, rebuild commands in its header), and `uv pip compile`
+  resolved it on PyPI to exactly the same 126 pins. `flygi graph nulls`
+  and `flygi data fetch` were run with --help. Each null took about six
+  minutes to build and each reservoir about two (their manifests). The
+  manifests of the five graph folders and the small JSON/YAML files of
+  the Kaggle staging copy were kept in data/manifests/removed-20261217/
+  (10 files, 88 KB; the two small .npz arrays were not kept).
+- Deleted, sizes by du: kaggle/dist/dataset 91 MB; nulls seed-20260921,
+  -22, -23 152 MB each; reservoirs edge_of_chaos and matched_random
+  (seed 20260922) 154 MB each; the raw connectome feather 1,002 MB;
+  .venv 1,424 MB. Free space went from 2.61 to 5.67 GiB. The checkout is
+  now 961 MB. No code runs until .venv is rebuilt from the saved list.
+- A slip, reported: the command that deleted .venv began by listing
+  processes running from it and did not stop when it found some. They
+  were five orphaned multiprocessing workers of a run started 2026-09-22
+  02:32 (parent gone, idle 86 days, 0% CPU), so nothing live broke, but
+  they still held 85 deleted .venv files open (117 MB). On the owner's go
+  they were ended with SIGTERM, after checking that all five still matched
+  by parent, start time and command; free space went from 6.04 to
+  6.15 GiB, and no deleted .venv file is held open any more.
+- Not deleted: the compiled base graphs, the pinned modulators null
+  (seed 20260921), tracked files, .git, and .fly-or-fake-work (the owner's
+  separate repository, msafdari/fly-or-fake).
+
+## December 6, 2026, 4:49 PM Pacific | The owner sets the correction posts aside; IJCNN 2027 terms re-read first-hand
+
+- The owner set aside the correction posts (steps 1 and 2 of the entry
+  below: the reply in 754287 and the live posts that still carry the
+  withdrawn sentence). The correction stays published in the repository
+  (docs/arenas/compass_correction_20261121.md). Emails 4 to 6 no longer
+  wait on a Kaggle post: each carries the corrected numbers itself and
+  links that page. Two phrases written while judging was under way were
+  removed from emails 4 and 5 in the local, git-ignored drafts file.
+- IJCNN 2027, re-read by this session on ijcnn.org (logged out,
+  2026-12-06; text copies in the session scratchpad): regular papers and
+  the new Position Paper track are both due 2027-01-31, with no time zone
+  shown (submission through Microsoft CMT, which needs an author account).
+  4 to 6 pages including figures, tables and references, up to 4 more at
+  $100 each; double-blind ("Anonymous Authors", own prior work cited in
+  the third person, preprints allowed); original and not under review
+  elsewhere; AI-generated text disclosed in the acknowledgements, with a
+  citation in the sections that use it. An accepted paper is published
+  only if one author's registration is paid by 2027-04-12 (11:59 PM AoE)
+  and the author presents it, in Cape Town or by a pre-recorded video
+  declared at registration. Early fee $950 (IEEE or INNS member) or $1,100
+  (non-member); student, life and workshop-only rates cannot cover a
+  paper. Position papers use the same format and system, titles begin
+  "Position: ", and they are judged on the strength of the perspective
+  rather than new empirical results; the listed topics include the role
+  of biological inspiration. The record's "zero operational tail" for the
+  regular paper (task8_venues/ijcnn2027_go_no_go.md) did not count this
+  registration and presentation requirement.
+- Next steps: 1. Owner: IJCNN go or no-go (regular paper, position paper,
+  or neither). 2. Owner: send emails 4 to 6 (email 4 needs the owner's
+  line about themselves).
+
 ## December 6, 2026, 12:45 AM Pacific | Results day recorded: FlyGI did not place in the Paper Track; what December still asks for
 
 The December 4 checklist (inside the "November 21, 2026, 1:00 AM Pacific"

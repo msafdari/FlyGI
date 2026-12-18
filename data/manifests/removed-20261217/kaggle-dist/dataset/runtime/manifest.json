@@ -1,0 +1,246 @@
+{
+  "counts": {
+    "aggregated_directed_edges": 25582837,
+    "annotated_neurons": 211577,
+    "disconnected_nodes": 217,
+    "edges_dropped_missing_annotations": 125828298,
+    "edges_dropped_node_filter": 445448,
+    "edges_dropped_self": 101,
+    "edges_zeroed_by_sign_or_normalization": 588242,
+    "missing_annotations": 88192826,
+    "modulatory_transmitters": 541,
+    "retained_neurons": 166700,
+    "runtime_nonzero_edges": 24994595,
+    "self_edges": 0,
+    "source_directed_edge_rows": 151856684,
+    "source_self_edges": 123,
+    "source_synaptic_contact_weight_sum": 311833243,
+    "synaptic_contact_weight_sum": 124177143,
+    "unknown_transmitters": 3177
+  },
+  "created_at": "2026-09-22T08:02:02.270401Z",
+  "dataframe_schemas": {
+    "annotations": {
+      "columns": [
+        "assignedOlHex1",
+        "assignedOlHex2",
+        "bodyId",
+        "flywireType",
+        "group",
+        "instance",
+        "somaSide",
+        "statusLabel",
+        "superclass",
+        "type",
+        "vfbId",
+        "hemibrainType",
+        "itoleeHl",
+        "supertype",
+        "birthtime",
+        "mancBodyid",
+        "mancGroup",
+        "mancType",
+        "subclass",
+        "synonyms",
+        "class",
+        "rootSide",
+        "somaNeuromere",
+        "trumanHl",
+        "dimorphism",
+        "matchingNotes",
+        "entryNerve",
+        "mancSerial",
+        "mcnsSerial",
+        "serialMotif",
+        "fruDsx",
+        "exitNerve",
+        "receptorType",
+        "somaLocation",
+        "tosomaLocation",
+        "status"
+      ],
+      "dtypes": {
+        "assignedOlHex1": "float64",
+        "assignedOlHex2": "float64",
+        "birthtime": "object",
+        "bodyId": "int64",
+        "class": "object",
+        "dimorphism": "object",
+        "entryNerve": "object",
+        "exitNerve": "object",
+        "flywireType": "object",
+        "fruDsx": "object",
+        "group": "float64",
+        "hemibrainType": "object",
+        "instance": "object",
+        "itoleeHl": "object",
+        "mancBodyid": "float64",
+        "mancGroup": "float64",
+        "mancSerial": "float64",
+        "mancType": "object",
+        "matchingNotes": "object",
+        "mcnsSerial": "float64",
+        "receptorType": "object",
+        "rootSide": "object",
+        "serialMotif": "object",
+        "somaLocation": "object",
+        "somaNeuromere": "object",
+        "somaSide": "object",
+        "status": "object",
+        "statusLabel": "category",
+        "subclass": "object",
+        "superclass": "object",
+        "supertype": "object",
+        "synonyms": "object",
+        "tosomaLocation": "object",
+        "trumanHl": "object",
+        "type": "object",
+        "vfbId": "object"
+      },
+      "rows": 211577
+    },
+    "neurotransmitters": {
+      "columns": [
+        "body",
+        "cell_type",
+        "total_nt_predictions",
+        "predicted_nt_confidence",
+        "predicted_nt",
+        "ground_truth",
+        "celltype_total_nt_predictions",
+        "celltype_predicted_nt",
+        "celltype_predicted_nt_confidence",
+        "consensus_nt"
+      ],
+      "dtypes": {
+        "body": "int64",
+        "cell_type": "object",
+        "celltype_predicted_nt": "object",
+        "celltype_predicted_nt_confidence": "float64",
+        "celltype_total_nt_predictions": "int32",
+        "consensus_nt": "object",
+        "ground_truth": "object",
+        "predicted_nt": "object",
+        "predicted_nt_confidence": "float64",
+        "total_nt_predictions": "int32"
+      },
+      "rows": 1835518
+    },
+    "weights": {
+      "columns": [
+        "body_pre",
+        "body_post",
+        "weight"
+      ],
+      "dtypes": {
+        "body_post": "int64",
+        "body_pre": "int64",
+        "weight": "int64"
+      },
+      "rows": 151856684
+    }
+  },
+  "format": "flygi.connectome-manifest/v1",
+  "matrix_convention": "W[post_index, pre_index]",
+  "outputs": [
+    {
+      "bytes": 93348402,
+      "name": "graph.npz",
+      "path": "graph.npz",
+      "sha256": "f5553b59d4efaab36600cee5c319d524e3023b27906642720c634f3a000babb9"
+    },
+    {
+      "bytes": 2464976,
+      "name": "node_metadata.npz",
+      "path": "node_metadata.npz",
+      "sha256": "2a84309be4f1ea860032476390de1ffa3b8ce635710898a13466a29e4d00eb0c"
+    },
+    {
+      "bytes": 3189,
+      "name": "groups.npz",
+      "path": "groups.npz",
+      "sha256": "09736379ce989268080f57b64f357e800cf446972007c1af2287a86b9985a89d"
+    }
+  ],
+  "preprocessing": {
+    "allow_self_edges": false,
+    "compress_output": true,
+    "epsilon": 1e-08,
+    "group_definitions": {
+      "descending_neurons": 1314
+    },
+    "matrix_convention": "W[post_index, pre_index]",
+    "modulator_treatment": "positive",
+    "node_filter_column": "superclass",
+    "node_filter_semantics": "non-null/non-empty",
+    "node_filter_values": null,
+    "node_order": "ascending uint64 bodyId",
+    "normalization": "incoming_l1",
+    "overwrite": false,
+    "sign_mode": "heuristic",
+    "spectral_radius": 0.9,
+    "strict_source_schema": true,
+    "transmitter_counts": {
+      "excitatory": 103720,
+      "inhibitory": 59262,
+      "modulator_treatment": "positive",
+      "modulatory": 541,
+      "unknown": 3177,
+      "unknown_treatment": "zero"
+    },
+    "unknown_transmitter_treatment": "zero",
+    "weight_transform": "log1p"
+  },
+  "propagation": "W @ activity",
+  "release": "male-cns:v1.0",
+  "software": {
+    "packages": {
+      "flygi": "0.1.0",
+      "numpy": "2.5.3",
+      "pandas": "2.3.3",
+      "pyarrow": "23.0.1",
+      "scipy": "1.18.1"
+    },
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python": "3.12.12",
+    "python_implementation": "CPython"
+  },
+  "sources": [
+    {
+      "bytes": 1051241946,
+      "downloaded_at": "2026-09-20T00:32:17.411461Z",
+      "expected_sha256": null,
+      "hash_verified": false,
+      "name": "weights",
+      "path": "/Users/mustafasafdari/Documents/ChatGPT/FlyGI/data/raw/connectome-weights-male-cns-v1.0-minconf-0.5.feather",
+      "sha256": "e35da783d1c686b2b58b3b87cd6a403ae43bfcfba8bff28e08ef752c1a56afc1",
+      "source_kind": "file",
+      "timestamp_source": "download_manifest",
+      "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/connectome-data/flat-connectome/connectome-weights-male-cns-v1.0-minconf-0.5.feather"
+    },
+    {
+      "bytes": 14483314,
+      "downloaded_at": "2026-09-20T00:32:32.758541Z",
+      "expected_sha256": null,
+      "hash_verified": false,
+      "name": "annotations",
+      "path": "/Users/mustafasafdari/Documents/ChatGPT/FlyGI/data/raw/body-annotations-male-cns-v1.0-minconf-0.5.feather",
+      "sha256": "2177e246113e4cfbf1e7772ec37c6da1955ff22e8063d0b1f833101f99a9a3b2",
+      "source_kind": "file",
+      "timestamp_source": "download_manifest",
+      "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/connectome-data/flat-connectome/body-annotations-male-cns-v1.0-minconf-0.5.feather"
+    },
+    {
+      "bytes": 43282834,
+      "downloaded_at": "2026-09-20T00:32:33.182753Z",
+      "expected_sha256": null,
+      "hash_verified": false,
+      "name": "neurotransmitters",
+      "path": "/Users/mustafasafdari/Documents/ChatGPT/FlyGI/data/raw/body-neurotransmitters-male-cns-v1.0.feather",
+      "sha256": "95c9289220663abeb3409f3ad9e5a7f8a53f8093f5139d15502cd08da8879621",
+      "source_kind": "file",
+      "timestamp_source": "download_manifest",
+      "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/connectome-data/flat-connectome/body-neurotransmitters-male-cns-v1.0.feather"
+    }
+  ]
+}

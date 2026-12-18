@@ -1,0 +1,82 @@
+{
+  "agent_mode": "controller-fly",
+  "attribution": "MaleCNS v1.0 (FlyEM/HHMI Janelia, University of Cambridge Department of Zoology, MRC Laboratory of Molecular Biology, Google Research), CC BY 4.0. These are modified derivative arrays, not an official release.",
+  "config_path": "configs/literal_rate_mb_learning.yaml",
+  "contains_connectome_assets": true,
+  "controller_path": "configs/combo_light_fap.yaml",
+  "created_at": "2026-09-28T18:33:06.894565+00:00",
+  "descending_neurons": 1314,
+  "edges": 24994595,
+  "files": [
+    {
+      "bytes": 93348402,
+      "path": "runtime/graph.npz",
+      "sha256": "f5553b59d4efaab36600cee5c319d524e3023b27906642720c634f3a000babb9"
+    },
+    {
+      "bytes": 2464976,
+      "path": "runtime/node_metadata.npz",
+      "sha256": "2a84309be4f1ea860032476390de1ffa3b8ce635710898a13466a29e4d00eb0c"
+    },
+    {
+      "bytes": 3189,
+      "path": "runtime/groups.npz",
+      "sha256": "09736379ce989268080f57b64f357e800cf446972007c1af2287a86b9985a89d"
+    },
+    {
+      "bytes": 7530,
+      "path": "runtime/manifest.json",
+      "sha256": "0286615f7cac594afea986742ed0113112e2d7322c853d4352e26eb8c16671e1"
+    },
+    {
+      "bytes": 124931,
+      "path": "runtime/retinotopy.npz",
+      "sha256": "ebc2b699e541330097a257003c2346f367d4beda1f04e88b2aaa1e1542db1a8d"
+    },
+    {
+      "bytes": 5380,
+      "path": "config.yaml",
+      "sha256": "3d5d17bfcdfeaba40437d899a5ef7149f7ca9aeaef7aca609eb1563fb46a9d38"
+    },
+    {
+      "bytes": 2695,
+      "path": "controller.yaml",
+      "sha256": "639f94494cfca094181cbbeef19916baa52f5643a394767b5d7568f01096672d"
+    }
+  ],
+  "format": "flygi-kaggle-dataset-v1",
+  "nodes": 166700,
+  "preprocessing": {
+    "allow_self_edges": false,
+    "compress_output": true,
+    "epsilon": 1e-08,
+    "group_definitions": {
+      "descending_neurons": 1314
+    },
+    "matrix_convention": "W[post_index, pre_index]",
+    "modulator_treatment": "positive",
+    "node_filter_column": "superclass",
+    "node_filter_semantics": "non-null/non-empty",
+    "node_filter_values": null,
+    "node_order": "ascending uint64 bodyId",
+    "normalization": "incoming_l1",
+    "overwrite": false,
+    "sign_mode": "heuristic",
+    "spectral_radius": 0.9,
+    "strict_source_schema": true,
+    "transmitter_counts": {
+      "excitatory": 103720,
+      "inhibitory": 59262,
+      "modulator_treatment": "positive",
+      "modulatory": 541,
+      "unknown": 3177,
+      "unknown_treatment": "zero"
+    },
+    "unknown_transmitter_treatment": "zero",
+    "weight_transform": "log1p"
+  },
+  "release": "male-cns:v1.0",
+  "slug": "megusalexandrus/flygi-malecns-runtime",
+  "source_runtime_dir": "data/processed/male-cns-v1.0/literal-rate-signed-modulators",
+  "total_bytes": 95949028
+}
